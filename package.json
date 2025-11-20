@@ -1,0 +1,7 @@
+{
+  "name": "trikal-darshi-monorepo",
+  "private": true,
+  "workspaces": [
+    "telegram"
+  ]
+}

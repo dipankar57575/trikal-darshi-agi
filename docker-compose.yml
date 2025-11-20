@@ -1,0 +1,14 @@
+version: '3.8'
+services:
+  maya:
+    build: ./deploy/render
+    ports:
+      - "8000:8000"
+  telegram:
+    image: node:18
+    working_dir: /app
+    volumes:
+      - ./telegram:/app
+    command: ["node", "controller.js"]
+    depends_on:
+      - maya
